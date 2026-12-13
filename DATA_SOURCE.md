@@ -11,7 +11,3 @@ This project uses historical Formula 1 data from [F1DB](https://github.com/f1db/
 - **License:** https://creativecommons.org/licenses/by/4.0/
 
 The dataset was downloaded in CSV format. Selected data was extracted, filtered, cleaned, and transformed for the prediction task.
-
-Modifications and preprocessing performed in this project will be documented in the notebook.
-
-F1DB is an independent open-source project. This project is not affiliated with or endorsed by F1DB or Formula One.
